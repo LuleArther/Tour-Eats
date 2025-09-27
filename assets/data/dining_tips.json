@@ -1,0 +1,100 @@
+{
+  "tips": [
+    {
+      "id": "1",
+      "title": "Tipping Guidelines",
+      "description": "Standard tipping practices in restaurants",
+      "content": "In most restaurants, it's customary to tip 15-20% of the total bill for good service. Some restaurants may include a service charge, so check your bill first.",
+      "icon": "💰",
+      "translations": {
+        "es": {
+          "title": "Guías de Propinas",
+          "description": "Prácticas estándar de propinas en restaurantes",
+          "content": "En la mayoría de los restaurantes, es costumbre dar propina del 15-20% del total de la cuenta por buen servicio. Algunos restaurantes pueden incluir un cargo por servicio, así que revisa tu cuenta primero."
+        },
+        "fr": {
+          "title": "Guide des Pourboires",
+          "description": "Pratiques standard de pourboire dans les restaurants",
+          "content": "Dans la plupart des restaurants, il est d'usage de donner un pourboire de 15-20% du montant total pour un bon service. Certains restaurants peuvent inclure des frais de service, vérifiez d'abord votre addition."
+        },
+        "de": {
+          "title": "Trinkgeld-Richtlinien",
+          "description": "Standard-Trinkgeld-Praktiken in Restaurants",
+          "content": "In den meisten Restaurants ist es üblich, 15-20% der Gesamtrechnung als Trinkgeld für guten Service zu geben. Einige Restaurants können eine Servicegebühr enthalten, prüfen Sie daher zuerst Ihre Rechnung."
+        }
+      }
+    },
+    {
+      "id": "2",
+      "title": "Table Manners",
+      "description": "Basic etiquette for dining",
+      "content": "Wait for everyone to be served before eating. Keep your phone on silent and avoid taking calls at the table. Use utensils from outside to inside.",
+      "icon": "🍽️",
+      "translations": {
+        "es": {
+          "title": "Modales en la Mesa",
+          "description": "Etiqueta básica para cenar",
+          "content": "Espera a que todos sean servidos antes de comer. Mantén tu teléfono en silencio y evita recibir llamadas en la mesa. Usa los utensilios de afuera hacia adentro."
+        },
+        "fr": {
+          "title": "Bonnes Manières à Table",
+          "description": "Étiquette de base pour dîner",
+          "content": "Attendez que tout le monde soit servi avant de manger. Gardez votre téléphone en silencieux et évitez de prendre des appels à table. Utilisez les ustensiles de l'extérieur vers l'intérieur."
+        },
+        "de": {
+          "title": "Tischmanieren",
+          "description": "Grundlegende Etikette beim Essen",
+          "content": "Warten Sie, bis alle bedient wurden, bevor Sie essen. Lassen Sie Ihr Telefon stumm und vermeiden Sie Anrufe am Tisch. Verwenden Sie das Besteck von außen nach innen."
+        }
+      }
+    },
+    {
+      "id": "3",
+      "title": "Reservations",
+      "description": "How to make and handle reservations",
+      "content": "Always call ahead for reservations, especially for popular restaurants. Arrive on time or call if you'll be late. Cancel if your plans change.",
+      "icon": "📞",
+      "translations": {
+        "es": {
+          "title": "Reservaciones",
+          "description": "Cómo hacer y manejar reservaciones",
+          "content": "Siempre llama con anticipación para reservaciones, especialmente para restaurantes populares. Llega a tiempo o llama si vas a llegar tarde. Cancela si tus planes cambian."
+        },
+        "fr": {
+          "title": "Réservations",
+          "description": "Comment faire et gérer les réservations",
+          "content": "Appelez toujours à l'avance pour les réservations, surtout pour les restaurants populaires. Arrivez à l'heure ou appelez si vous êtes en retard. Annulez si vos plans changent."
+        },
+        "de": {
+          "title": "Reservierungen",
+          "description": "Wie man Reservierungen macht und handhabt",
+          "content": "Rufen Sie immer im Voraus für Reservierungen an, besonders bei beliebten Restaurants. Kommen Sie pünktlich an oder rufen Sie an, wenn Sie zu spät kommen. Stornieren Sie, wenn sich Ihre Pläne ändern."
+        }
+      }
+    },
+    {
+      "id": "4",
+      "title": "Cultural Considerations",
+      "description": "Respecting local dining customs",
+      "content": "Different cultures have different dining customs. Research local practices, dress appropriately, and be respectful of cultural differences.",
+      "icon": "🌍",
+      "translations": {
+        "es": {
+          "title": "Consideraciones Culturales",
+          "description": "Respetando las costumbres locales de cena",
+          "content": "Diferentes culturas tienen diferentes costumbres de cena. Investiga las prácticas locales, vístete apropiadamente y respeta las diferencias culturales."
+        },
+        "fr": {
+          "title": "Considérations Culturelles",
+          "description": "Respecter les coutumes locales de restauration",
+          "content": "Différentes cultures ont différentes coutumes de restauration. Recherchez les pratiques locales, habillez-vous de manière appropriée et respectez les différences culturelles."
+        },
+        "de": {
+          "title": "Kulturelle Überlegungen",
+          "description": "Respektierung lokaler Essgewohnheiten",
+          "content": "Verschiedene Kulturen haben verschiedene Essgewohnheiten. Recherchieren Sie lokale Praktiken, kleiden Sie sich angemessen und respektieren Sie kulturelle Unterschiede."
+        }
+      }
+    }
+  ]
+}

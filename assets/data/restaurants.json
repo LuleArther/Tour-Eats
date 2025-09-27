@@ -1,0 +1,404 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "The Roots Restaurant",
+      "description": "Top choice for authentic and healthy Ugandan dishes, renowned for their Luwombo in a serene setting",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80",
+      "address": "Kafu Road, Kampala, Uganda",
+      "phone": "+256-700-123456",
+      "rating": 4.8,
+      "reviewCount": 186,
+      "cuisine": "Ugandan",
+      "priceRange": "$$-$$$",
+      "openingHours": [
+        "Monday: 10:00 AM - 10:00 PM",
+        "Tuesday: 10:00 AM - 10:00 PM",
+        "Wednesday: 10:00 AM - 10:00 PM",
+        "Thursday: 10:00 AM - 10:00 PM",
+        "Friday: 10:00 AM - 11:00 PM",
+        "Saturday: 10:00 AM - 11:00 PM",
+        "Sunday: 11:00 AM - 9:00 PM"
+      ],
+      "translations": {
+        "name_es": "Restaurante Las Raíces",
+        "name_fr": "Restaurant Les Racines",
+        "name_de": "Das Wurzeln Restaurant",
+        "name_sw": "Mkahawa Mizizi",
+        "name_zh": "根源餐厅",
+        "name_ja": "ルーツレストラン",
+        "description_es": "Primera opción para platos ugandeses auténticos y saludables, reconocido por su Luwombo en un ambiente sereno",
+        "description_fr": "Premier choix pour des plats ougandais authentiques et sains, renommé pour leur Luwombo dans un cadre serein",
+        "description_de": "Top-Wahl für authentische und gesunde ugandische Gerichte, berühmt für ihr Luwombo in ruhiger Umgebung",
+        "description_sw": "Chaguo la juu la vyakula vya kiuganda halisi na vya afya, maarufu kwa Luwombo wao katika mazingira ya utulivu",
+        "description_zh": "正宗健康乌干达菜的首选，以其在宁静环境中的Luwombo而闻名",
+        "description_ja": "本格的で健康的なウガンダ料理のトップチョイス、静かな環境でのルオンボで有名"
+      },
+      "menu": [
+        {
+          "id": "1",
+          "name": "Luwombo (Chicken)",
+          "description": "Traditional Ugandan dish of chicken steamed in banana leaves with groundnut sauce",
+          "price": 12.00,
+          "imageUrl": "https://images.unsplash.com/photo-1572441713132-51c75654db73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Main Course",
+          "isVegetarian": false,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Luwombo (Pollo)",
+              "description": "Plato tradicional ugandés de pollo al vapor en hojas de plátano con salsa de maní"
+            },
+            "fr": {
+              "name": "Luwombo (Poulet)",
+              "description": "Plat traditionnel ougandais de poulet cuit à la vapeur dans des feuilles de bananier avec sauce aux arachides"
+            },
+            "de": {
+              "name": "Luwombo (Huhn)",
+              "description": "Traditionelles ugandisches Gericht aus Huhn, gedämpft in Bananenblättern mit Erdnusssauce"
+            },
+            "sw": {
+              "name": "Luwombo (Kuku)",
+              "description": "Chakula cha jadi cha Kiuganda cha kuku iliyopikwa kwa mvuke katika majani ya ndizi na mchuzi wa karanga"
+            },
+            "zh": {
+              "name": "卢翁博（鸡肉）",
+              "description": "传统的乌干达菜，用香蕉叶蒸鸡肉配花生酱"
+            },
+            "ja": {
+              "name": "ルオンボ（チキン）",
+              "description": "バナナの葉で蒸したチキンにピーナッツソースを添えた伝統的なウガンダ料理"
+            }
+          }
+        },
+        {
+          "id": "2",
+          "name": "Matooke with G-nut Sauce",
+          "description": "Green bananas cooked with aromatic spices and served with rich groundnut sauce",
+          "price": 8.50,
+          "imageUrl": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Main Course",
+          "isVegetarian": true,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Matooke con Salsa G-nut",
+              "description": "Plátanos verdes cocidos con especias aromáticas y servidos con rica salsa de maní"
+            },
+            "fr": {
+              "name": "Matooke avec Sauce G-nut",
+              "description": "Bananes vertes cuites avec des épices aromatiques et servies avec une riche sauce aux arachides"
+            },
+            "de": {
+              "name": "Matooke mit G-nut Sauce",
+              "description": "Grüne Bananen mit aromatischen Gewürzen gekocht und mit reicher Erdnusssauce serviert"
+            },
+            "sw": {
+              "name": "Matooke na Mchuzi wa Karanga",
+              "description": "Ndizi za kijani zilizopikwa na viungo vya harufu nzuri na kutumikia na mchuzi mzuri wa karanga"
+            },
+            "zh": {
+              "name": "马托克配花生酱",
+              "description": "用芳香香料烹制的青香蕉配浓郁花生酱"
+            },
+            "ja": {
+              "name": "マトケとGナッツソース",
+              "description": "香り豊かなスパイスで調理したグリーンバナナに濃厚なピーナッツソースを添えて"
+            }
+          }
+        },
+        {
+          "id": "3",
+          "name": "Posho and Beans",
+          "description": "Traditional cornmeal staple served with seasoned beans and vegetables",
+          "price": 6.00,
+          "imageUrl": "https://images.unsplash.com/photo-1574653853027-5759562c6c49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Main Course",
+          "isVegetarian": true,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Posho y Frijoles",
+              "description": "Alimento básico tradicional de harina de maíz servido con frijoles sazonados y verduras"
+            },
+            "fr": {
+              "name": "Posho et Haricots",
+              "description": "Aliment de base traditionnel à base de farine de maïs servi avec des haricots assaisonnés et des légumes"
+            },
+            "de": {
+              "name": "Posho und Bohnen",
+              "description": "Traditionelles Maismehl-Grundnahrungsmittel serviert mit gewürzten Bohnen und Gemüse"
+            },
+            "sw": {
+              "name": "Posho na Maharage",
+              "description": "Chakula cha msingi cha jadi cha unga wa mahindi kinachotumikia na maharage yaliyotiwa viungo na mboga"
+            },
+            "zh": {
+              "name": "波肖和豆子",
+              "description": "传统玉米面主食配调味豆类和蔬菜"
+            },
+            "ja": {
+              "name": "ポショと豆",
+              "description": "調味した豆と野菜を添えた伝統的なコーンミールの主食"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Jikoni Restaurant",
+      "description": "Delicious traditional Ugandan food in large portions, with options for both buffet and à la carte",
+      "imageUrl": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80",
+      "address": "Clement Hill Road, Kampala, Uganda",
+      "phone": "+256-700-234567",
+      "rating": 4.6,
+      "reviewCount": 142,
+      "cuisine": "Ugandan",
+      "priceRange": "$-$$",
+      "openingHours": [
+        "Monday: 9:00 AM - 10:00 PM",
+        "Tuesday: 9:00 AM - 10:00 PM",
+        "Wednesday: 9:00 AM - 10:00 PM",
+        "Thursday: 9:00 AM - 10:00 PM",
+        "Friday: 9:00 AM - 11:00 PM",
+        "Saturday: 9:00 AM - 11:00 PM",
+        "Sunday: 10:00 AM - 9:00 PM"
+      ],
+      "translations": {
+        "name_es": "Restaurante Jikoni",
+        "name_fr": "Restaurant Jikoni",
+        "name_de": "Jikoni Restaurant",
+        "name_sw": "Mkahawa wa Jikoni",
+        "name_zh": "吉科尼餐厅",
+        "name_ja": "ジコニレストラン",
+        "description_es": "Deliciosa comida tradicional ugandesa en porciones grandes, con opciones tanto de buffet como a la carta",
+        "description_fr": "Délicieuse cuisine traditionnelle ougandaise en grandes portions, avec des options buffet et à la carte",
+        "description_de": "Köstliche traditionelle ugandische Küche in großen Portionen, mit Buffet- und À-la-carte-Optionen",
+        "description_sw": "Chakula kitamu cha jadi cha Kiuganda katika vipimo vikubwa, na chaguzi za buffet na a la carte",
+        "description_zh": "美味的传统乌干达菜，分量大，提供自助餐和点菜选择",
+        "description_ja": "大盛りの美味しい伝統的なウガンダ料理、ビュッフェとアラカルトの両方のオプションあり"
+      },
+      "menu": [
+        {
+          "id": "4",
+          "name": "Ugandan Rolex",
+          "description": "Popular street food - chapati rolled with eggs, vegetables and sauce",
+          "price": 3.50,
+          "imageUrl": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Snacks",
+          "isVegetarian": false,
+          "isSpicy": true,
+          "translations": {
+            "es": {
+              "name": "Rolex Ugandés",
+              "description": "Comida callejera popular - chapati enrollado con huevos, verduras y salsa"
+            },
+            "fr": {
+              "name": "Rolex Ougandais",
+              "description": "Nourriture de rue populaire - chapati roulé avec des œufs, légumes et sauce"
+            },
+            "de": {
+              "name": "Ugandische Rolex",
+              "description": "Beliebtes Straßenessen - Chapati gerollt mit Eiern, Gemüse und Sauce"
+            },
+            "sw": {
+              "name": "Rolex ya Kiuganda",
+              "description": "Chakula cha mtaani kinachopendelewa - chapati iliyozungushwa na mayai, mboga na mchuzi"
+            },
+            "zh": {
+              "name": "乌干达劳力士",
+              "description": "受欢迎的街头食品 - 卷有鸡蛋、蔬菜和酱汁的薄饼"
+            },
+            "ja": {
+              "name": "ウガンダロレックス",
+              "description": "人気のストリートフード - 卵、野菜、ソースを巻いたチャパティ"
+            }
+          }
+        },
+        {
+          "id": "5",
+          "name": "Steamed Fish",
+          "description": "Fresh tilapia steamed with local herbs and spices, served with vegetables",
+          "price": 15.00,
+          "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Main Course",
+          "isVegetarian": false,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Pescado al Vapor",
+              "description": "Tilapia fresca al vapor con hierbas y especias locales, servida con verduras"
+            },
+            "fr": {
+              "name": "Poisson à la Vapeur",
+              "description": "Tilapia fraîche cuite à la vapeur avec des herbes et épices locales, servie avec des légumes"
+            },
+            "de": {
+              "name": "Gedämpfter Fisch",
+              "description": "Frischer Tilapia gedämpft mit lokalen Kräutern und Gewürzen, serviert mit Gemüse"
+            },
+            "sw": {
+              "name": "Samaki wa Mvuke",
+              "description": "Samaki wa tilapia mpya aliyepikwa kwa mvuke na majani na viungo vya mtaani, anayetumikia na mboga"
+            },
+            "zh": {
+              "name": "蒸鱼",
+              "description": "用当地香草和香料蒸制的新鲜罗非鱼，配蔬菜"
+            },
+            "ja": {
+              "name": "蒸し魚",
+              "description": "地元のハーブとスパイスで蒸した新鮮なティラピア、野菜付き"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "KING KAFUNDA",
+      "description": "Tasty and affordable local foods with a modern twist, located behind Acacia Mall",
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+      "address": "Sturrock Road, Behind Acacia Mall, Kampala, Uganda",
+      "phone": "+256-700-345678",
+      "rating": 4.4,
+      "reviewCount": 198,
+      "cuisine": "Modern Ugandan",
+      "priceRange": "$-$$",
+      "openingHours": [
+        "Monday: 8:00 AM - 11:00 PM",
+        "Tuesday: 8:00 AM - 11:00 PM",
+        "Wednesday: 8:00 AM - 11:00 PM",
+        "Thursday: 8:00 AM - 11:00 PM",
+        "Friday: 8:00 AM - 12:00 AM",
+        "Saturday: 8:00 AM - 12:00 AM",
+        "Sunday: 9:00 AM - 10:00 PM"
+      ],
+      "translations": {
+        "name_es": "REY KAFUNDA",
+        "name_fr": "ROI KAFUNDA",
+        "name_de": "KÖNIG KAFUNDA",
+        "name_sw": "MFALME KAFUNDA",
+        "name_zh": "卡芬达国王",
+        "name_ja": "キングカフンダ",
+        "description_es": "Comidas locales sabrosas y asequibles con un toque moderno, ubicado detrás del centro comercial Acacia",
+        "description_fr": "Cuisine locale savoureuse et abordable avec une touche moderne, situé derrière le centre commercial Acacia",
+        "description_de": "Leckere und erschwingliche lokale Speisen mit modernem Touch, hinter der Acacia Mall gelegen",
+        "description_sw": "Vyakula vya mtaani vilivyo na ladha na bei nafuu pamoja na muongozo wa kisasa, viko nyuma ya Acacia Mall",
+        "description_zh": "美味实惠的本地食品，带有现代风味，位于金合欢购物中心后面",
+        "description_ja": "アカシアモールの裏にある、モダンなタッチを加えた美味しくて手頃な地元料理"
+      },
+      "menu": [
+        {
+          "id": "6",
+          "name": "Modern Katogo",
+          "description": "Traditional breakfast dish reimagined with premium ingredients and modern presentation",
+          "price": 9.00,
+          "imageUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Breakfast",
+          "isVegetarian": false,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Katogo Moderno",
+              "description": "Plato tradicional de desayuno reimaginado con ingredientes premium y presentación moderna"
+            },
+            "fr": {
+              "name": "Katogo Moderne",
+              "description": "Plat de petit-déjeuner traditionnel réinventé avec des ingrédients premium et une présentation moderne"
+            },
+            "de": {
+              "name": "Modernes Katogo",
+              "description": "Traditionelles Frühstücksgericht neu interpretiert mit Premium-Zutaten und moderner Präsentation"
+            },
+            "sw": {
+              "name": "Katogo ya Kisasa",
+              "description": "Chakula cha jadi cha asubuhi kilichoundwa upya na viungo vya hali ya juu na uwasilishaji wa kisasa"
+            },
+            "zh": {
+              "name": "现代卡托戈",
+              "description": "用优质食材和现代呈现方式重新诠释的传统早餐菜"
+            },
+            "ja": {
+              "name": "モダンカトゴ",
+              "description": "プレミアム食材とモダンなプレゼンテーションで再構成した伝統的な朝食料理"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "The Lawns Restaurant",
+      "description": "Fine dining restaurant serving an array of international dishes and game meat in a classy setting",
+      "imageUrl": "https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80",
+      "address": "Lower Kololo Terrace Road, Kampala, Uganda",
+      "phone": "+256-700-456789",
+      "rating": 4.9,
+      "reviewCount": 87,
+      "cuisine": "International",
+      "priceRange": "$$$-$$$$",
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:00 PM - 11:00 PM",
+        "Wednesday: 6:00 PM - 11:00 PM",
+        "Thursday: 6:00 PM - 11:00 PM",
+        "Friday: 6:00 PM - 12:00 AM",
+        "Saturday: 6:00 PM - 12:00 AM",
+        "Sunday: 12:00 PM - 9:00 PM"
+      ],
+      "translations": {
+        "name_es": "Restaurante The Lawns",
+        "name_fr": "Restaurant The Lawns",
+        "name_de": "The Lawns Restaurant",
+        "name_sw": "Mkahawa wa The Lawns",
+        "name_zh": "草坪餐厅",
+        "name_ja": "ザローンズレストラン",
+        "description_es": "Restaurante de alta cocina que sirve una variedad de platos internacionales y carne de caza en un ambiente elegante",
+        "description_fr": "Restaurant gastronomique servant une gamme de plats internationaux et de gibier dans un cadre élégant",
+        "description_de": "Gehobenes Restaurant mit einer Auswahl an internationalen Gerichten und Wildfleisch in eleganter Atmosphäre",
+        "description_sw": "Mkahawa wa hali ya juu unayotoa aina mbalimbali za vyakula vya kimataifa na nyama za porini katika mazingira ya kifahari",
+        "description_zh": "高档餐厅，在优雅的环境中供应各种国际菜肴和野味",
+        "description_ja": "上品な環境で各種国際料理とジビエ料理を提供する高級レストラン"
+      },
+      "menu": [
+        {
+          "id": "7",
+          "name": "Grilled Crocodile",
+          "description": "Exotic grilled crocodile meat with local herbs and spices, a unique Ugandan delicacy",
+          "price": 35.00,
+          "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+          "category": "Game Meat",
+          "isVegetarian": false,
+          "isSpicy": false,
+          "translations": {
+            "es": {
+              "name": "Cocodrilo a la Parrilla",
+              "description": "Exótica carne de cocodrilo a la parrilla con hierbas y especias locales, una delicia única de Uganda"
+            },
+            "fr": {
+              "name": "Crocodile Grillé",
+              "description": "Viande de crocodile grillée exotique avec des herbes et épices locales, une délicatesse unique de l'Ouganda"
+            },
+            "de": {
+              "name": "Gegrilltes Krokodil",
+              "description": "Exotisches gegrilltes Krokodilsfleisch mit lokalen Kräutern und Gewürzen, eine einzigartige ugandische Delikatesse"
+            },
+            "sw": {
+              "name": "Mamba wa Mchuzi",
+              "description": "Nyama ya mamba ya kigeni iliyokaangwa na majani na viungo vya mtaani, utamu wa kipekee wa Kiuganda"
+            },
+            "zh": {
+              "name": "烤鳄鱼肉",
+              "description": "用当地香草和香料烤制的异国鳄鱼肉，乌干达独特美味"
+            },
+            "ja": {
+              "name": "グリルワニ肉",
+              "description": "地元のハーブとスパイスで焼いたエキゾチックなワニ肉、ウガンダ独特の珍味"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
